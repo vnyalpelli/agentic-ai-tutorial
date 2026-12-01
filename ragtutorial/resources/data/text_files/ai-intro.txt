@@ -1,0 +1,353 @@
+# Introduction to Artificial Intelligence
+
+## 1. What is Artificial Intelligence?
+
+Artificial Intelligence, commonly known as AI, is a branch of computer science focused on developing systems capable of performing tasks that typically require human intelligence. These tasks include reasoning, learning, problem-solving, decision-making, language understanding, and visual perception.
+
+The term Artificial Intelligence was introduced by John McCarthy in 1956 at the Dartmouth Conference, which is widely considered a foundational event in the history of AI.
+
+Artificial intelligence is used in healthcare, finance, education, manufacturing, transportation, cybersecurity, and software engineering.
+
+## 2. Types of Artificial Intelligence
+
+Artificial intelligence can be classified into three categories based on its capabilities.
+
+Artificial Narrow Intelligence, also known as ANI, is designed to perform specific tasks. Examples include recommendation systems, voice assistants, facial recognition systems, and spam detection systems.
+
+Artificial General Intelligence, also known as AGI, refers to a hypothetical system capable of understanding, learning, and performing a broad range of intellectual tasks at human-like levels.
+
+Artificial Superintelligence, also known as ASI, refers to a hypothetical form of intelligence that exceeds human intellectual capabilities across most domains.
+
+## 3. Machine Learning
+
+Machine Learning, or ML, is a subset of artificial intelligence that enables computers to learn patterns from data without being explicitly programmed with rules for every possible situation.
+
+Machine learning models are trained using historical data and mathematical algorithms. Once trained, these models can make predictions or decisions based on previously unseen data.
+
+Machine learning is commonly divided into supervised learning, unsupervised learning, and reinforcement learning.
+
+Popular machine learning algorithms include linear regression, logistic regression, decision trees, random forests, support vector machines, and clustering algorithms.
+
+## 4. Supervised Learning
+
+Supervised learning is a machine learning approach in which models are trained using labeled data. Each training example contains input data and a corresponding expected output.
+
+Supervised learning is commonly used for classification and regression problems.
+
+Classification predicts discrete categories, such as whether an email is spam or whether a transaction is fraudulent.
+
+Regression predicts continuous numerical values, such as house prices, sales revenue, or temperature.
+
+Common supervised learning algorithms include linear regression, logistic regression, decision trees, random forests, and support vector machines.
+
+## 5. Unsupervised Learning
+
+Unsupervised learning is a machine learning approach in which models analyze data without predefined labels.
+
+The objective is to discover hidden patterns, relationships, and structures within the data.
+
+Clustering groups similar data points together. Dimensionality reduction reduces the number of features while preserving important information.
+
+Common unsupervised learning algorithms include K-means clustering, hierarchical clustering, DBSCAN, and principal component analysis.
+
+Unsupervised learning is used in customer segmentation, anomaly detection, exploratory data analysis, and recommendation systems.
+
+## 6. Reinforcement Learning
+
+Reinforcement learning is a machine learning approach in which an agent learns by interacting with an environment.
+
+The agent performs actions and receives rewards or penalties based on the outcomes of those actions.
+
+The objective is to learn a strategy that maximizes cumulative rewards over time.
+
+Important reinforcement learning concepts include agents, environments, states, actions, rewards, and policies.
+
+Reinforcement learning is used in robotics, game-playing systems, resource optimization, and autonomous decision-making.
+
+## 7. Deep Learning
+
+Deep learning is a subset of machine learning that uses artificial neural networks with multiple layers to learn complex patterns from data.
+
+Deep learning models are particularly effective when working with large datasets containing images, audio, video, and text.
+
+Common deep learning architectures include convolutional neural networks, recurrent neural networks, and transformers.
+
+Convolutional neural networks are commonly used for image recognition and computer vision.
+
+Recurrent neural networks are designed to process sequential data.
+
+Transformer architectures are widely used in natural language processing and generative artificial intelligence.
+
+## 8. Artificial Neural Networks
+
+Artificial neural networks are computational models loosely inspired by the structure of biological neural networks.
+
+A neural network typically consists of an input layer, one or more hidden layers, and an output layer.
+
+Each artificial neuron receives input values, applies weights and biases, and uses an activation function to produce an output.
+
+During training, the network adjusts its weights to minimize a loss function.
+
+Backpropagation calculates gradients of the loss with respect to model parameters. Optimization algorithms such as gradient descent use these gradients to update the parameters.
+
+Common activation functions include ReLU, sigmoid, and tanh.
+
+## 9. Natural Language Processing
+
+Natural Language Processing, commonly known as NLP, is a branch of artificial intelligence that enables computers to process, understand, and generate human language.
+
+Common NLP applications include language translation, sentiment analysis, text summarization, question answering, document classification, and chatbots.
+
+Tokenization is the process of dividing text into smaller units called tokens. Tokens may represent words, parts of words, punctuation, or individual characters.
+
+Modern NLP systems frequently use transformer-based models to capture contextual relationships between words and phrases.
+
+## 10. Generative Artificial Intelligence
+
+Generative AI refers to artificial intelligence systems capable of creating new content based on patterns learned during training.
+
+Generative AI can produce text, images, audio, video, software code, and other forms of digital content.
+
+Unlike traditional predictive machine learning models, which primarily classify information or predict specific outcomes, generative models create new outputs.
+
+Examples of generative AI model families include GPT, Claude, Gemini, and Llama.
+
+Generative AI is used for content creation, software development, customer support, research assistance, education, and business process automation.
+
+## 11. Large Language Models
+
+Large Language Models, commonly known as LLMs, are machine learning models trained on large collections of textual and other data.
+
+Many modern large language models use transformer architectures and generate text by predicting successive tokens based on the preceding context.
+
+LLMs can perform tasks such as question answering, summarization, translation, code generation, reasoning, and conversational assistance.
+
+An LLM does not automatically have access to real-time information or private enterprise documents. External tools, retrieval systems, and connected data sources can extend its capabilities.
+
+LLMs may generate incorrect or fabricated information, a phenomenon commonly known as hallucination.
+
+## 12. Transformer Architecture
+
+The transformer architecture was introduced in 2017 in a research paper titled Attention Is All You Need.
+
+Transformers use attention mechanisms to identify relationships between tokens within a sequence.
+
+Self-attention allows tokens to attend to other relevant tokens according to the model's attention constraints.
+
+Multi-head attention allows a model to capture different types of relationships simultaneously.
+
+Unlike traditional recurrent neural networks, transformers allow greater parallelization during training.
+
+Transformers form the foundation of many modern large language models.
+
+## 13. Embeddings
+
+An embedding is a numerical vector representation of information such as text, images, or audio.
+
+Embedding models transform unstructured information into vectors that capture meaningful features and semantic relationships.
+
+Text with similar meanings generally produces vectors that are close together in the embedding space.
+
+For example, the sentences "The automobile requires maintenance" and "The car needs servicing" may produce similar embeddings even though they use different words.
+
+The dimensionality of an embedding depends on the selected embedding model.
+
+Embeddings are used in semantic search, recommendation systems, document retrieval, clustering, and retrieval-augmented generation.
+
+## 14. Vector Databases
+
+A vector database is a data storage system designed to store, index, and retrieve high-dimensional vectors.
+
+Vector databases enable similarity searches by comparing query vectors against stored vectors.
+
+Common similarity and distance measures include cosine similarity, Euclidean distance, and dot product.
+
+Unlike traditional keyword search, vector search can retrieve information based on semantic meaning rather than exact word matches.
+
+Examples of vector databases and vector search solutions include Chroma, Pinecone, Qdrant, Weaviate, Milvus, and FAISS.
+
+Vector records can also contain metadata such as document names, page numbers, timestamps, categories, and access permissions.
+
+Metadata filtering allows retrieval systems to restrict searches to specific categories or sources.
+
+## 15. Retrieval-Augmented Generation
+
+Retrieval-Augmented Generation, or RAG, combines information retrieval with large language model generation.
+
+RAG allows an AI application to retrieve relevant information from external knowledge sources and provide that information to a language model as context.
+
+A typical RAG architecture consists of two primary pipelines: the document ingestion pipeline and the query retrieval pipeline.
+
+The document ingestion pipeline loads documents, splits them into chunks, generates embeddings, and stores the embeddings in a vector database.
+
+The query retrieval pipeline converts the user's question into an embedding, retrieves relevant chunks, constructs a prompt containing the retrieved context, and sends the prompt to a language model.
+
+RAG does not require updating the underlying model's parameters whenever new documents are added.
+
+RAG is commonly used in enterprise knowledge assistants, customer support systems, technical documentation assistants, and legal document search applications.
+
+## 16. Document Chunking
+
+Document chunking is the process of dividing large documents into smaller segments before generating embeddings.
+
+Chunking helps retrieval systems identify specific portions of documents relevant to a user's question.
+
+Common chunking strategies include fixed-size chunking, recursive character splitting, token-based chunking, semantic chunking, and document structure-based chunking.
+
+Chunk size determines the approximate amount of information contained in each chunk.
+
+Chunk overlap preserves some information between adjacent chunks to reduce the risk of losing context at chunk boundaries.
+
+Small chunks can improve retrieval precision but may contain insufficient context. Large chunks can preserve more context but may introduce irrelevant information.
+
+The optimal chunking strategy depends on the document structure, embedding model, retrieval requirements, and language model context window.
+
+## 17. Retrieval Strategies
+
+Retrieval strategies determine how relevant information is selected from a knowledge base.
+
+Similarity search retrieves documents whose embeddings are closest to the query embedding.
+
+Keyword search retrieves documents containing matching words or phrases.
+
+Hybrid search combines semantic vector search with traditional keyword search.
+
+Maximum Marginal Relevance, also known as MMR, balances relevance with diversity to reduce redundant retrieval results.
+
+Reranking uses an additional model to reorder retrieved documents based on their relevance to the original question.
+
+The Top K parameter determines how many results are selected during a retrieval operation.
+
+An effective retrieval strategy should balance accuracy, relevance, response latency, and computational cost.
+
+## 18. Prompt Engineering
+
+Prompt engineering is the process of designing instructions and input context to improve the quality of responses generated by large language models.
+
+A prompt may contain system instructions, user questions, contextual information, examples, and output format requirements.
+
+Zero-shot prompting asks a model to perform a task without providing examples.
+
+Few-shot prompting provides a small number of examples demonstrating the expected behavior.
+
+In a RAG application, the prompt commonly instructs the language model to answer using the retrieved document context.
+
+A well-designed RAG prompt may also instruct the model to acknowledge when the available information is insufficient to answer a question.
+
+## 19. Fine-Tuning
+
+Fine-tuning is the process of further training a pretrained model using additional data to adapt it to a specific task or domain.
+
+Unlike RAG, fine-tuning modifies model parameters.
+
+Fine-tuning can improve task-specific behavior, response formatting, domain terminology, and instruction-following capabilities.
+
+However, fine-tuning is generally not the preferred mechanism for maintaining frequently changing factual information.
+
+Parameter-efficient fine-tuning techniques, such as Low-Rank Adaptation, commonly known as LoRA, reduce training requirements by updating a smaller set of trainable parameters.
+
+RAG and fine-tuning can be combined within the same AI application.
+
+## 20. AI Agents
+
+An AI agent is a software system that uses artificial intelligence to pursue goals by interpreting information, making decisions, and performing actions.
+
+LLM-based agents may use external tools to interact with databases, APIs, applications, and other systems.
+
+An agent may consist of a language model, instructions, tools, memory, state management, and an execution workflow.
+
+Unlike a simple chatbot that only generates responses, an agent can perform multistep tasks and interact with external systems when authorized.
+
+For example, a software engineering agent may analyze a feature request, examine an existing codebase, generate implementation changes, create test cases, and prepare a code review summary.
+
+AI agents should include appropriate permission controls, validation mechanisms, and human approval for sensitive or consequential operations.
+
+## 21. Agentic AI and Multi-Agent Systems
+
+Agentic AI refers to AI systems capable of pursuing objectives through planning, decision-making, tool usage, and iterative execution.
+
+A multi-agent system consists of multiple agents that collaborate to complete a task.
+
+Each agent may have a specialized responsibility, such as research, planning, implementation, testing, or validation.
+
+For example, an automated software development workflow may include a requirements analysis agent, a design agent, a coding agent, a testing agent, and a code review agent.
+
+An orchestration layer coordinates communication, task execution, state transitions, and error handling between agents.
+
+Multi-agent systems can improve specialization and modularity but may introduce additional complexity, computational cost, and coordination challenges.
+
+## 22. LangChain and LangGraph
+
+LangChain is a software framework designed to simplify the development of applications powered by large language models.
+
+LangChain provides abstractions for language models, prompt templates, document loaders, text splitters, embedding models, vector stores, retrievers, and tools.
+
+LangGraph is a framework for building stateful AI workflows and agent-based applications using graph structures.
+
+A LangGraph workflow consists of nodes, edges, and shared state.
+
+Nodes represent operations or processing steps. Edges define transitions between nodes. Conditional edges determine the next execution step based on workflow state.
+
+LangGraph supports capabilities such as persistence, checkpointing, conditional execution, and human-in-the-loop workflows.
+
+LangChain and LangGraph can be used together to build document retrieval applications, intelligent assistants, and complex agentic workflows.
+
+## 23. Model Context Protocol
+
+Model Context Protocol, commonly known as MCP, is an open protocol designed to standardize how AI applications connect to external tools, resources, and services.
+
+An MCP server exposes capabilities that an MCP-compatible client can discover and use.
+
+MCP can provide access to tools, resources, and reusable prompts.
+
+For example, an MCP server may expose operations for querying a database, accessing a Git repository, retrieving documentation, or interacting with an issue tracking system.
+
+MCP is not a replacement for RAG. RAG focuses on retrieving relevant information for language model generation, whereas MCP standardizes connectivity between AI applications and external capabilities.
+
+Both technologies can be used together in enterprise AI applications.
+
+## 24. AI Model Evaluation
+
+AI model evaluation measures the quality, reliability, and effectiveness of an artificial intelligence system.
+
+Traditional machine learning evaluation metrics include accuracy, precision, recall, F1 score, and mean squared error.
+
+Generative AI evaluation may measure factual accuracy, relevance, completeness, consistency, safety, and instruction adherence.
+
+RAG evaluation can be divided into retrieval evaluation and generation evaluation.
+
+Retrieval evaluation measures whether the system retrieves relevant documents. Generation evaluation measures whether the language model produces an accurate answer grounded in the retrieved context.
+
+Common RAG evaluation concepts include context precision, context recall, answer relevance, and faithfulness.
+
+Faithfulness measures whether generated claims are supported by the provided context.
+
+## 25. Responsible Artificial Intelligence
+
+Responsible AI focuses on developing and deploying artificial intelligence systems in a safe, transparent, reliable, and ethical manner.
+
+Important considerations include fairness, privacy, accountability, explainability, security, and human oversight.
+
+AI systems may produce biased results when their training data contains historical or societal biases.
+
+Enterprise AI applications should protect sensitive information, enforce access controls, and monitor system behavior.
+
+Prompt injection is a security risk in which malicious instructions attempt to manipulate an AI application's behavior.
+
+AI-generated responses should be validated when they are used for important financial, medical, legal, or operational decisions.
+
+## 26. AI in Software Engineering
+
+Artificial intelligence is increasingly used throughout the software development lifecycle.
+
+During requirements analysis, AI can summarize feature requests and identify missing acceptance criteria.
+
+During software design, AI can assist with architecture discussions, design documentation, and technical trade-off analysis.
+
+During implementation, AI can generate code, suggest refactoring opportunities, and explain existing codebases.
+
+During testing, AI can generate test cases, identify coverage gaps, and analyze failed test results.
+
+During production support, AI can assist with log analysis, incident investigation, root cause analysis, and remediation recommendations.
+
+AI-assisted software engineering can improve productivity, but generated outputs require appropriate human review, security validation, and quality verification.
