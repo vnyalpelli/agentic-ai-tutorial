@@ -1,0 +1,75 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 4 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 5 0 R >> >> /Contents 7 0 R >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Length 779 >>
+stream
+BT
+/F1 11 Tf
+50 750 Td
+16 TL
+(Agent Memory Systems and Agentic RAG \(Page 1 of 2\)) Tj
+T* (--------------------------------------------------) Tj
+T* (1. The Triad of Short-Term Memory in LangGraph) Tj
+T* (- State Reducer \(add_messages\): Defines how new messages merge into) Tj
+T* (  the conversation list instead of overwriting previous turns.) Tj
+T* (- Checkpointer + thread_id: Persists state snapshots across turns.) Tj
+T* (- Stream Modes \(values/updates\): Exposes intermediate step outputs.) Tj
+T* () Tj
+T* (2. Long-Term Semantic Memory) Tj
+T* (Vector stores such as ChromaDB index document chunks and past user) Tj
+T* (preferences as dense embeddings \(e.g., 384-d vectors from MiniLM\).) Tj
+T* (Deterministic chunk IDs prevent duplicate vectors on re-ingestion.) Tj
+ET
+endstream
+endobj
+7 0 obj
+<< /Length 706 >>
+stream
+BT
+/F1 11 Tf
+50 750 Td
+16 TL
+(Agent Memory Systems and Agentic RAG \(Page 2 of 2\)) Tj
+T* (--------------------------------------------------) Tj
+T* (3. Corrective and Adaptive RAG) Tj
+T* (An agentic RAG workflow treats retrieval as an active tool rather) Tj
+T* (than a passive step. The agent can:) Tj
+T* (- Inspect retrieved chunks for relevance before answering.) Tj
+T* (- Rewrite ambiguous queries and re-query with metadata filters.) Tj
+T* (- Fall back to live web search \(e.g., Tavily\) if local docs miss.) Tj
+T* () Tj
+T* (4. Metadata Filtering) Tj
+T* (Storing primitive metadata \(source_file, page, doc_index\) allows) Tj
+T* (the retriever to scope searches to specific files or sections.) Tj
+ET
+endstream
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000247 00000 n 
+0000000373 00000 n 
+0000000443 00000 n 
+0000001272 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+2028
+%%EOF

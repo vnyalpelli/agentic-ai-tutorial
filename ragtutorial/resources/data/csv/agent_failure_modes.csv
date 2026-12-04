@@ -1,0 +1,7 @@
+failure_id,failure_mode,root_cause,detection_signal,mitigation_strategy
+FM-01,Infinite Tool Loop,Model retries failing tool call with identical args,Step count hits recursion_limit,Return structured error ToolMessage and add max iteration guard
+FM-02,Hallucinated Tool Arguments,Ambiguous tool docstring or missing schema types,Pydantic ValidationError on tool input,Add clear field descriptions and Literal/enum constraints
+FM-03,Stale Context Overflow,Unbounded message history exceeds context window,Rising latency and dropped early instructions,Apply summarization middleware or sliding message window
+FM-04,Duplicate Vector Retrieval,Ingestion ran multiple times with random UUIDs,Identical chunks returned at rank 1 and rank 2,Use deterministic document IDs and upsert instead of blind append
+FM-05,Unintended Side Effect,Destructive tool executed without confirmation,Unauthorized state change in external system,Gate destructive tools behind HITL interrupt or middleware approval
+FM-06,Silent Subprocess Exit,Child stdio MCP server launched with wrong Python/path,McpError Connection closed during initialize,Pass sys.executable and absolute path to server script

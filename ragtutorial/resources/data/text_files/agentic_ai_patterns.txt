@@ -1,0 +1,39 @@
+Agentic AI Development: Core Design Patterns and Best Practices
+=================================================================
+
+1. What Makes an AI System "Agentic"?
+Unlike single-turn prompt-response workflows, an agentic AI system can reason
+about a goal, plan multi-step actions, invoke external tools or APIs, observe
+results, and iterate until a stopping condition is reached.
+
+2. Foundational Agent Patterns
+- ReAct (Reason + Act): The model alternates between generating reasoning traces
+  and invoking tools, using tool observations to inform the next step.
+- Plan-and-Execute: A planner LLM decomposes a complex objective into ordered
+  tasks, while a worker agent or executor runs each step and updates the plan.
+- Reflection & Self-Critique: An evaluator pass checks generated outputs against
+  quality criteria or unit tests and feeds corrections back into the loop.
+- Multi-Agent Supervisor / Orchestrator: Specialized agents (researcher, coder,
+  reviewer) collaborate under a routing supervisor or shared state graph.
+
+3. State, Memory, and Persistence
+- Short-term memory keeps conversation history and intermediate tool calls inside
+  a thread-scoped state reducer (such as LangGraph's `add_messages`).
+- Checkpointing persists graph state after every step so long-running workflows
+  can pause, recover from failures, and support human-in-the-loop interrupts.
+- Long-term semantic memory uses vector databases and retrieval-augmented
+  generation (RAG) to surface prior facts or user preferences across sessions.
+
+4. Guardrails and Human-in-the-Loop (HITL)
+Production agents should enforce strict boundaries:
+- Require explicit human approval before high-impact tool calls (writes,
+  payments, deletions, external emails).
+- Cap maximum recursion / step counts to prevent infinite tool loops.
+- Validate tool arguments with strict schemas (e.g., Pydantic) and handle tool
+  execution errors gracefully so the agent can self-correct.
+
+5. Observability and Evaluation
+Evaluating agentic workflows requires measuring more than final answer text:
+- Trajectory accuracy: Did the agent call the right tools in a sensible order?
+- Groundedness / Faithfulness: Are claims supported by retrieved context?
+- Latency and token budget: How many LLM round-trips and tokens did the task use?

@@ -1,0 +1,85 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 4 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 5 0 R >> >> /Contents 7 0 R >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Length 1167 >>
+stream
+BT
+/F1 11 Tf
+50 750 Td
+16 TL
+(Agentic AI Architecture and Production Patterns \(Page 1 of 2\)) Tj
+T* (-------------------------------------------------------------) Tj
+T* (1. Anatomy of an Agentic System) Tj
+T* (An AI agent combines a foundation LLM with structured state, memory,) Tj
+T* (tool bindings, and a control loop. Rather than answering in one pass,) Tj
+T* (the agent inspects observations and iteratively decides the next step.) Tj
+T* () Tj
+T* (2. Core Architectural Components) Tj
+T* (- Reasoning Engine: Selects actions, formats tool arguments, and decides) Tj
+T* (  when enough evidence has been gathered to answer the user.) Tj
+T* (- Tool Layer: Typed Python functions or Model Context Protocol \(MCP\)) Tj
+T* (  servers exposing search, database queries, code execution, and APIs.) Tj
+T* (- State & Checkpointing: A shared state graph stores message history) Tj
+T* (  via reducers \(e.g., add_messages\) and persists checkpoints by thread_id.) Tj
+T* () Tj
+T* (3. Tool Routing and Graph Control Flow) Tj
+T* (Conditional edges evaluate the latest AIMessage. If tool_calls exist,) Tj
+T* (control routes to the ToolNode; otherwise it routes to END.) Tj
+ET
+endstream
+endobj
+7 0 obj
+<< /Length 1056 >>
+stream
+BT
+/F1 11 Tf
+50 750 Td
+16 TL
+(Agentic AI Architecture and Production Patterns \(Page 2 of 2\)) Tj
+T* (-------------------------------------------------------------) Tj
+T* (4. Model Context Protocol \(MCP\) Integration) Tj
+T* (MCP decouples tool providers from agent runtimes. Local tools run over) Tj
+T* (stdio subprocesses, while remote services expose streamable HTTP APIs.) Tj
+T* (Adapters convert MCP tool schemas into standard LangChain tools.) Tj
+T* () Tj
+T* (5. Human-in-the-Loop \(HITL\) Safety Gates) Tj
+T* (High-risk operations such as writes or external notifications can pause) Tj
+T* (execution with interrupt\(\) or HumanInTheLoopMiddleware. State freezes at) Tj
+T* (the checkpoint until an external Command\(resume=...\) provides approval.) Tj
+T* () Tj
+T* (6. Retrieval-Augmented Agents \(Agentic RAG\)) Tj
+T* (Instead of static single-shot retrieval, an agentic RAG pipeline can) Tj
+T* (rewrite poor queries, filter vector store metadata, verify groundedness,) Tj
+T* (and fall back to web search when local documents lack the answer.) Tj
+ET
+endstream
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000247 00000 n 
+0000000373 00000 n 
+0000000443 00000 n 
+0000001661 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+2768
+%%EOF

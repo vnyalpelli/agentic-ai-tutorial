@@ -1,0 +1,27 @@
+Model Context Protocol (MCP) Engineering Notes
+==============================================
+
+1. Purpose of MCP
+MCP provides a standardized interface between AI agent runtimes (clients) and
+external capability providers (servers). Instead of rewriting custom tool
+wrappers per framework, any MCP-compatible client can discover and invoke tools
+exposed by any MCP server.
+
+2. Transport Modes
+- stdio: The client spawns the server as a local child process and exchanges
+  JSON-RPC 2.0 messages over stdin and stdout. Ideal for local CLI tools,
+  filesystem helpers, and local code/math utilities. Never print non-protocol
+  logs to stdout in stdio servers, or the JSON-RPC parser will break.
+- Streamable HTTP: The server runs independently over HTTP/HTTPS (e.g., on
+  localhost:8000/mcp or a remote host). Multiple clients or distributed workers
+  can connect concurrently without managing child processes.
+
+3. Tool Discovery & Schema Translation
+During initialization, the client performs a handshake and calls list_tools.
+Adapters such as MultiServerMCPClient convert each MCP tool's JSON Schema into
+a LangChain BaseTool so models can invoke them natively via tool calling.
+
+4. Practical Tips on Windows
+- Always pass the active virtual environment's Python executable (sys.executable)
+  when spawning stdio servers so child processes resolve installed packages.
+- Use absolute script paths to avoid working-directory mismatches.

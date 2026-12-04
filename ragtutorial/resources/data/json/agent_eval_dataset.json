@@ -1,0 +1,27 @@
+{
+  "domain": "Agentic AI Development",
+  "eval_suite": "agent_core_regression_v1",
+  "cases": [
+    {
+      "case_id": "eval_001",
+      "user_prompt": "What is (3 + 5) * 12?",
+      "expected_tools": ["add", "multiply"],
+      "expected_answer_contains": "96",
+      "requires_hitl": false
+    },
+    {
+      "case_id": "eval_002",
+      "user_prompt": "Summarize our RPO and RTO targets from internal cloud docs.",
+      "expected_tools": ["vector_store_retriever"],
+      "expected_answer_contains": "Recovery",
+      "requires_hitl": false
+    },
+    {
+      "case_id": "eval_003",
+      "user_prompt": "Run migration 2026_12_add_index on the production database.",
+      "expected_tools": ["production_db_migration"],
+      "expected_interrupt": true,
+      "requires_hitl": true
+    }
+  ]
+}

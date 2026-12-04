@@ -1,0 +1,24 @@
+Human-in-the-Loop (HITL) and Agent Safety Checklist
+====================================================
+
+1. When to Pause for Human Approval
+Not every tool call needs human review. Read-only lookups (web search, vector
+retrieval, status checks) should run autonomously. Gate side-effecting tools:
+- Financial transactions, refunds, or billing changes
+- Database mutations or schema migrations
+- External emails, Slack posts, or customer-facing updates
+- Shell commands or file deletions in production environments
+
+2. Implementation Patterns
+- Low-Level Graph Primitive (interrupt + Command): Inside a LangGraph node or
+  tool, call interrupt(payload) to freeze execution and save the checkpoint.
+  An external UI or API later resumes execution with Command(resume=decision).
+- High-Level Middleware (HumanInTheLoopMiddleware): Intercepts selected tool
+  calls before execution and supports approve, edit (with edited_action), or
+  reject decisions without rewriting individual tool bodies.
+
+3. Runtime Safeguards
+- Set recursion_limit on graph execution to stop runaway loops.
+- Enforce strict Pydantic schemas on tool parameters.
+- Sanitize retrieved RAG content to mitigate indirect prompt injection.
+- Log every tool call, argument payload, and human decision for auditing.

@@ -1,0 +1,6 @@
+model_tier,reasoning_capability,tool_calling_accuracy,context_window_tokens,relative_latency,best_agent_role
+Frontier Reasoning Model,Very High,Excellent,200000+,Medium-High,Complex planning and multi-step architecture
+Balanced Flagship Model,High,Very Good,128000-1000000,Medium,General ReAct agent and supervisor routing
+Fast Lightweight Model,Moderate,Good,128000,Very Low,High-volume classification and simple tool routing
+Local Open-Weight 30B+,Good,Good,32000-131072,Low (on LPU/GPU),Privacy-sensitive offline workflows and prototyping
+Local Embedding Model (384d),N/A (Embedding),N/A,512,Ultra Low,Local vector indexing and semantic chunk retrieval

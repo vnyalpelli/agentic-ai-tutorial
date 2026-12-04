@@ -19,3 +19,7 @@ pypdf
 sentence-transformers
 faiss-cpu
 chromadb
+unstructured[xlsx,docx]
+jq
+docx2txt
+pageindex

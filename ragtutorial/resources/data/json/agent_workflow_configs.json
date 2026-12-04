@@ -1,0 +1,32 @@
+{
+  "domain": "Agentic AI Development",
+  "workflows": [
+    {
+      "workflow_id": "wf_customer_support_rag",
+      "pattern": "Agentic RAG + HITL",
+      "entry_node": "classify_intent",
+      "checkpointer": "PostgresSaver",
+      "recursion_limit": 25,
+      "tools": ["vector_store_retriever", "ticket_lookup", "issue_refund"],
+      "hitl_gated_tools": ["issue_refund"]
+    },
+    {
+      "workflow_id": "wf_research_supervisor",
+      "pattern": "Multi-Agent Supervisor",
+      "entry_node": "supervisor",
+      "checkpointer": "MemorySaver",
+      "recursion_limit": 40,
+      "subagents": ["web_researcher", "document_analyst", "report_writer"],
+      "hitl_gated_tools": []
+    },
+    {
+      "workflow_id": "wf_mcp_ops_assistant",
+      "pattern": "ReAct + MCP Tools",
+      "entry_node": "agent",
+      "checkpointer": "SqliteSaver",
+      "recursion_limit": 20,
+      "mcp_servers": ["math_stdio", "weather_http", "monitoring_http"],
+      "hitl_gated_tools": ["restart_service"]
+    }
+  ]
+}

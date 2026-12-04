@@ -1,0 +1,38 @@
+{
+  "domain": "Agentic AI Development",
+  "version": "1.0",
+  "tools": [
+    {
+      "name": "tavily_web_search",
+      "category": "retrieval",
+      "transport": "api",
+      "requires_approval": false,
+      "description": "Searches live web pages and returns ranked snippets with source URLs for grounding agent responses.",
+      "parameters": ["query", "max_results"]
+    },
+    {
+      "name": "vector_store_retriever",
+      "category": "rag",
+      "transport": "local",
+      "requires_approval": false,
+      "description": "Embeds the user query and retrieves top-k semantically similar document chunks from ChromaDB.",
+      "parameters": ["query", "top_k", "score_threshold"]
+    },
+    {
+      "name": "mcp_math_server",
+      "category": "computation",
+      "transport": "stdio",
+      "requires_approval": false,
+      "description": "Executes deterministic arithmetic operations over the Model Context Protocol stdio transport.",
+      "parameters": ["a", "b"]
+    },
+    {
+      "name": "production_db_migration",
+      "category": "execution",
+      "transport": "internal_rpc",
+      "requires_approval": true,
+      "description": "Applies schema migrations to a live database; gated by a human-in-the-loop interrupt before running.",
+      "parameters": ["migration_id", "dry_run"]
+    }
+  ]
+}

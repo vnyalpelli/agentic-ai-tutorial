@@ -1,0 +1,7 @@
+framework,language,primary_paradigm,supports_hitl,supports_mcp,persistence_model,best_use_case
+LangGraph,Python/JS,Stateful Directed Graph,Yes (interrupt/Command),Yes (langchain-mcp-adapters),Checkpointers (Memory/Postgres/SQLite),Complex stateful multi-agent workflows
+LangChain Agents,Python/JS,ReAct + Middleware Loop,Yes (HumanInTheLoopMiddleware),Yes,Thread checkpointer,Rapid tool-calling single agents
+AutoGen,Python/.NET,Conversational Multi-Agent,Yes (UserProxyAgent),Via adapters,Session state,Autonomous agent-to-agent simulations
+CrewAI,Python,Role-Based Crews & Flows,Yes (human_input flag),Yes,Memory + Flow state,Role-playing sequential or hierarchical teams
+Semantic Kernel,C#/Python/Java,Plugins & Process Framework,Yes,Yes,Thread / Vector stores,Enterprise .NET and Azure integrations
+LlamaIndex Workflows,Python/TS,Event-Driven Async Workflows,Yes,Yes,Workflow Context,RAG-heavy document and data pipelines
